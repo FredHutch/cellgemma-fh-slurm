@@ -13,7 +13,6 @@ __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 # website build
-site/
 # local settings and secrets
 .env
 .DS_Store
