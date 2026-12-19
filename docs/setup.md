@@ -11,7 +11,7 @@ half an hour, most of it downloading.
 
 ```bash
 ssh maestro                    # the head node for the chorus GPU nodes
-git clone https://github.com/robert-mcdermott/cellgemma-fh-slurm.git ~/cellgemma-fh-slurm
+git clone https://github.com/fredhutch/cellgemma-fh-slurm.git ~/cellgemma-fh-slurm
 cd ~/cellgemma-fh-slurm
 ```
 
@@ -26,7 +26,7 @@ add them to `~/.bashrc`, so every shell and every job you submit has them:
 
 ```bash
 cat >> ~/.bashrc <<'EOF'
-# CellGemma on the cluster (https://github.com/robert-mcdermott/cellgemma-fh-slurm)
+# CellGemma on the cluster (https://github.com/fredhutch/cellgemma-fh-slurm)
 export CELLGEMMA_VENV=/fh/fast/lastname_f/cellgemma/envs/cellgemma
 export CELLGEMMA_MODEL_DIR=/fh/fast/lastname_f/cellgemma/models/cellgemma-e4b
 EOF

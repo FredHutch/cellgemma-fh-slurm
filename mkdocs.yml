@@ -1,6 +1,6 @@
 site_name: CellGemma on the Fred Hutch cluster
 site_description: Run Google DeepMind's CellGemma as batch jobs on Fred Hutch's SLURM cluster, as a regular user.
-repo_url: https://github.com/robert-mcdermott/cellgemma-fh-slurm
+repo_url: https://github.com/fredhutch/cellgemma-fh-slurm
 repo_name: cellgemma-fh-slurm
 edit_uri: blob/main/docs/
 copyright: Research use only. CellGemma predictions are hypotheses that need laboratory validation.

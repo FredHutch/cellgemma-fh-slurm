@@ -41,7 +41,7 @@ Run these on maestro, the head node for the GPU nodes (`ssh maestro`). Replace `
 with your lab's folder name.
 
 ```bash
-git clone https://github.com/robert-mcdermott/cellgemma-fh-slurm.git ~/cellgemma-fh-slurm
+git clone https://github.com/fredhutch/cellgemma-fh-slurm.git ~/cellgemma-fh-slurm
 cd ~/cellgemma-fh-slurm
 export CELLGEMMA_VENV=/fh/fast/lastname_f/cellgemma/envs/cellgemma
 export CELLGEMMA_MODEL_DIR=/fh/fast/lastname_f/cellgemma/models/cellgemma-e4b

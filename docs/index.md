@@ -43,7 +43,7 @@ in the next pages. Replace `lastname_f` with your lab's folder name.
 
 ```bash
 # 1. On maestro (ssh maestro): get the scripts and point them at your lab storage
-git clone https://github.com/robert-mcdermott/cellgemma-fh-slurm.git ~/cellgemma-fh-slurm
+git clone https://github.com/fredhutch/cellgemma-fh-slurm.git ~/cellgemma-fh-slurm
 cd ~/cellgemma-fh-slurm
 export CELLGEMMA_VENV=/fh/fast/lastname_f/cellgemma/envs/cellgemma
 export CELLGEMMA_MODEL_DIR=/fh/fast/lastname_f/cellgemma/models/cellgemma-e4b
